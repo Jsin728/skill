@@ -1,0 +1,5 @@
+name: "matt_tdd"
+title: "tdd"
+description: "Matt Pocock skills /tdd: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests. 当用户提到 /tdd、tdd，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

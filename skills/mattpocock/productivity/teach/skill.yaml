@@ -1,0 +1,5 @@
+name: "matt_teach"
+title: "teach"
+description: "Matt Pocock skills /teach: Teach the user a new skill or concept, within this workspace. 当用户提到 /teach、teach，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

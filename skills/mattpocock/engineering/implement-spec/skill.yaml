@@ -1,0 +1,5 @@
+name: "matt_implement_spec"
+title: "implement-spec"
+description: "Matt Pocock skills /implement-spec: Implement the result of /to-spec and /to-tickets in code. 当用户提到 /implement-spec、implement-spec，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

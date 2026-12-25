@@ -1,0 +1,5 @@
+name: "matt_wayfinder"
+title: "wayfinder"
+description: "Matt Pocock skills /wayfinder: Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear. 当用户提到 /wayfinder、wayfinder，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

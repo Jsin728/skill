@@ -1,0 +1,5 @@
+name: "matt_research"
+title: "research"
+description: "Matt Pocock skills /research: Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent. 当用户提到 /research、research，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

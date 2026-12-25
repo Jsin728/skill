@@ -1,0 +1,5 @@
+name: "matt_prototype"
+title: "prototype"
+description: "Matt Pocock skills /prototype: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. 当用户提到 /prototype、prototype，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

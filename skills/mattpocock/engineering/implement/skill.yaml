@@ -1,0 +1,5 @@
+name: "matt_implement"
+title: "implement"
+description: "Matt Pocock skills /implement: Implement a piece of work based on a spec or set of tickets. 当用户提到 /implement、implement，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

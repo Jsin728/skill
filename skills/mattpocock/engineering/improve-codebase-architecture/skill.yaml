@@ -1,0 +1,5 @@
+name: "matt_improve_codebase_architecture"
+title: "improve-codebase-architecture"
+description: "Matt Pocock skills /improve-codebase-architecture: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. 当用户提到 /improve-codebase-architecture、improve-codebase-architecture，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

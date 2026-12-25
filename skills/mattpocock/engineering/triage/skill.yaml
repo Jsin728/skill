@@ -1,0 +1,5 @@
+name: "matt_triage"
+title: "triage"
+description: "Matt Pocock skills /triage: Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs. 当用户提到 /triage、triage，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "matt_code_review"
+title: "code-review"
+description: "Matt Pocock skills /code-review: Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\"review since X\\". 当用户提到 /code-review、code-review，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

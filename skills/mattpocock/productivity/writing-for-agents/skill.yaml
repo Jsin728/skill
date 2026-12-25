@@ -1,0 +1,5 @@
+name: "matt_writing_for_agents"
+title: "writing-for-agents"
+description: "Matt Pocock skills /writing-for-agents: Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. 当用户提到 /writing-for-agents、writing-for-agents，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

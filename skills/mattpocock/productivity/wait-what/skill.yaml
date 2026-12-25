@@ -1,0 +1,5 @@
+name: "matt_wait_what"
+title: "wait-what"
+description: "Matt Pocock skills /wait-what: Stop. That last message did not land: re-pitch it. 当用户提到 /wait-what、wait-what，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

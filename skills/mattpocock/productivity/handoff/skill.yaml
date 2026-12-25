@@ -1,0 +1,5 @@
+name: "matt_handoff"
+title: "handoff"
+description: "Matt Pocock skills /handoff: Compact the current conversation into a handoff document for another agent to pick up. 当用户提到 /handoff、handoff，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

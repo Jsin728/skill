@@ -1,0 +1,5 @@
+name: "matt_to_questionnaire"
+title: "to-questionnaire"
+description: "Matt Pocock skills /to-questionnaire: Turn a decision you can't fully answer into a questionnaire for someone else to fill in. 当用户提到 /to-questionnaire、to-questionnaire，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

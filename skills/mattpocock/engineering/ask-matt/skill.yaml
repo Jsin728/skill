@@ -1,0 +1,5 @@
+name: "matt_ask_matt"
+title: "ask-matt"
+description: "Matt Pocock skills /ask-matt: Ask which skill or flow fits your situation. A router over the skills in this repo. 当用户提到 /ask-matt、ask-matt，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

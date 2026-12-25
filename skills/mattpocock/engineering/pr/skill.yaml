@@ -1,0 +1,5 @@
+name: "matt_pr"
+title: "pr"
+description: "Matt Pocock skills /pr: Use when writing a PR body. 当用户提到 /pr、pr，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

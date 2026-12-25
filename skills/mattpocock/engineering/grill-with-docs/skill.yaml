@@ -1,0 +1,5 @@
+name: "matt_grill_with_docs"
+title: "grill-with-docs"
+description: "Matt Pocock skills /grill-with-docs: A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. 当用户提到 /grill-with-docs、grill-with-docs，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "matt_diagnosing_bugs"
+title: "diagnosing-bugs"
+description: "Matt Pocock skills /diagnosing-bugs: Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow. 当用户提到 /diagnosing-bugs、diagnosing-bugs，或任务符合该技能用途时使用。"
+category: "Work and knowledge"
+include_in_prompt: false
